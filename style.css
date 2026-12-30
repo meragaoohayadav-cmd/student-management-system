@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f3f6ff;
+    color: #222;
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    color: #243b80;
+    margin-bottom: 25px;
+}
+
+h2 {
+    margin: 20px 0;
+    color: #344c9a;
+}
+
+p {
+    margin: 15px;
+}
+
+input {
+    width: 280px;
+    padding: 12px;
+    margin: 8px;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+}
+
+button {
+    background: #344cdb;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #192b91;
+}
+
+a {
+    color: #344cdb;
+    text-decoration: none;
+    margin: 10px;
+}
+/* Table Design */
+table {
+    width: 90%;
+    margin: 25px auto;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+th {
+    background: #344cdb;
+    color: white;
+    padding: 15px;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid #ddd;
+}
+
+tr:hover {
+    background: #eef1ff;
+}
+
+/* Form Design */
+form {
+    background: white;
+    padding: 25px;
+    width: 350px;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Link Hover */
+a:hover {
+    color: #192b91;
+    text-decoration: underline;
+}
+
+/* Search Box */
+#searchStudent {
+    width: 320px;
+    margin: 20px;
+}
